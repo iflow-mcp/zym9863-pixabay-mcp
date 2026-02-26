@@ -1,5 +1,5 @@
 {
-  "name": "pixabay-mcp",
+  "name": "@iflow-mcp/zym9863-pixabay-mcp",
   "version": "0.3.0",
   "description": "A Model Context Protocol server for Pixabay image search",
   "author": "zym9863",
@@ -15,7 +15,7 @@
   },
   "type": "module",
   "bin": {
-    "pixabay-mcp": "./build/index.js"
+    "iflow-mcp-zym9863-pixabay-mcp": "./build/index.js"
   },
   "files": [
     "build"
